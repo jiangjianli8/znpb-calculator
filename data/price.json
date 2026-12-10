@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-10 06:12:57",
+  "updated_at": "2026-12-10 22:52:40",
   "source": "smm_ajax",
   "pb": {
     "price": 15675,
     "source": "SMM 1#铅锭",
     "unit": "元/吨",
-    "renew_date": "2026-12-09"
+    "renew_date": "2026-12-10"
   },
   "zn": {
-    "price": 23650,
+    "price": 23705,
     "source": "SMM 1#锌锭",
     "unit": "元/吨",
-    "renew_date": "2026-12-09"
+    "renew_date": "2026-12-10"
   }
 }
